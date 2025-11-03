@@ -1,0 +1,10 @@
+{
+  "welcome": "Welcome to Online Law Portal",
+  "login": "Login",
+  "register": "Register",
+  "aadhaar_placeholder": "Enter 12-digit Aadhaar",
+  "aadhaar_ok": "Format looks good",
+  "aadhaar_invalid": "Aadhaar must be 12 digits",
+  "upload_document": "Upload Document",
+  "select_language": "Select Language"
+}

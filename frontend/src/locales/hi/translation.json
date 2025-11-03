@@ -1,0 +1,10 @@
+{
+  "welcome": "ऑनलाइन लॉ पोर्टल में आपका स्वागत है",
+  "login": "लॉगिन",
+  "register": "रजिस्टर",
+  "aadhaar_placeholder": "12-अंकों का आधार दर्ज करें",
+  "aadhaar_ok": "फॉर्मेट सही है",
+  "aadhaar_invalid": "आधार 12 अंक होना चाहिए",
+  "upload_document": "दस्तावेज़ अपलोड करें",
+  "select_language": "भाषा चुनें"
+}
